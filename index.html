@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Speed Tester</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Typing Speed Tester</h1>
+        </header>
+        
+        <div class="settings">
+            <label for="duration">Test Duration:</label>
+            <select id="duration">
+                <option value="30">30 seconds</option>
+                <option value="60" selected>60 seconds</option>
+                <option value="120">120 seconds</option>
+            </select>
+        </div>
+        
+        <div class="text-display" id="text-display">
+            <!-- Paragraph will be inserted here -->
+        </div>
+        
+        <textarea id="input-field" placeholder="Start typing here..." disabled></textarea>
+        
+        <div class="stats">
+            <div class="stat">
+                <span class="label">WPM:</span>
+                <span id="wpm">0</span>
+            </div>
+            <div class="stat">
+                <span class="label">Accuracy:</span>
+                <span id="accuracy">100%</span>
+            </div>
+            <div class="stat">
+                <span class="label">Mistakes:</span>
+                <span id="mistakes">0</span>
+            </div>
+            <div class="stat">
+                <span class="label">Time:</span>
+                <span id="timer">60s</span>
+            </div>
+        </div>
+        
+        <div class="progress-bar">
+            <div class="progress" id="progress"></div>
+        </div>
+        
+        <div class="controls">
+            <button id="start-btn">Start Test</button>
+            <button id="restart-btn">Restart</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
